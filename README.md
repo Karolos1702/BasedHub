@@ -142,15 +142,18 @@ can be changed in the hub (Keys tab, or right-click a toggle).
   breakers, moves up from the garage to the warehouse, and there builds racks of server nodes, with the
   drop splitters, power strips, network switch and AC the room needs. Machines stand in neat rows; nothing
   is left in the way. One account went from 4 to 15,430 TF hands off. Robux is never asked for.
-- **Blade Ball**: an auto parry and more, in tabs of their own. It parries by pressing your own Block key at
-  the moment the ball reaches the server's parry range, timed from the server's own ball positions and your
-  ping, so the game's own parry runs as if you pressed it. A triggerbot for balls handed to you up close,
-  clash spam, a Slashes of Fury burst, a wait while Infinity, Time Hole or Freeze holds the ball, and your
-  ability as a last save. Auto curve picks who gets the ball (the one with least time to react, nearest,
-  farthest, random, or a name you type) without ever moving your view. Presets, timing jitter and a hit
-  chance if you want it to look human. Ball ESP with its target and a time-to-impact readout, playtime
-  rewards and free wheel spins claimed (never a paid spin), and any sword in the game on your character,
-  seen only by you. Auto parry is on by default.
+- **Blade Ball**: an auto parry and more, in tabs of their own. It parries by pressing your own Block key, so
+  the game's own parry runs as if you pressed it, timed on the ball's real path: the hub reads how the server
+  steers the ball, so a curved shot, and a fast straight one that swerves late, are timed where they will
+  really arrive. Up close it presses again the moment a parry lands. A triggerbot for balls handed to you up
+  close, clash spam, a Slashes of Fury burst, a wait while Infinity, Time Hole, Freeze or a Singularity holds
+  the ball, Forcefield, Pull, Death Slash and Phantom handled, and your ability as a last save. Auto curve
+  picks who gets the ball (the one with least time to react, nearest, farthest, random, or a name you type)
+  without ever moving your view, and in a 1v1 can bend your shot up, sideways or back. Auto move and jumps
+  if you want them. Presets, timing jitter, parry accuracy and a hit chance if you want it to look human.
+  Ball ESP with its target and a time-to-impact readout, playtime rewards and free wheel spins claimed
+  (never a paid spin), and any sword in the game on your character, seen only by you. Auto parry is on by
+  default.
 - **Adopt Me!**: an auto farm for the whole game. The gingerbread on the main map: all 160 pieces every
   round, taken the moment a round starts, the pile cashed in, and presents given to players in the server
   for more. Every need of every pet you have out, and your own as a baby: food, drink, bath, sleep, potty,
