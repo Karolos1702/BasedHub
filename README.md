@@ -132,6 +132,13 @@ can be changed in the hub (Keys tab, or right-click a toggle).
   reach are flown to; a field full of tokens is swept in a rush, and a heap of them in another field is fetched.
   It walks round trees, pots and fences and never stays stuck. A Crafting section runs the Blender: it orders
   what you pick and collects it when it is done.
+  Planters are grown where they grow best for the nectar you have least of, harvested and planted again; items,
+  dice and boosts are used on their own cooldowns, quests get the items, goo and toys they ask for, and what you
+  pick is kept in stock. Bosses (Mondo Chick, King Beetle, Tunnel Bear, Coconut Crab, Stump Snail and more) and
+  Vicious Bees on a night patrol are fought from out of reach; the Ant Challenge is played for you, dodging every
+  ant. The farm follows boosted fields, blooms by petal colour, your field balloon and fireflies; Micro-Converters
+  make honey without the trip home. Badge tickets and inbox stickers are claimed, a new amulet is kept only when it
+  is better, and a Travel tab takes you anywhere in one press. It never walks into the Trade Hub's portal.
 - **Steal An Egg**: an auto farm. It steals eggs past the guards, plants and hatches them, wears the best
   and rides the treadmill for speed; it walks for real at the speed the server allows (one account went
   from 0 to 721 money a second without losing an egg).
