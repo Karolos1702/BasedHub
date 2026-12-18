@@ -144,11 +144,14 @@ can be changed in the hub (Keys tab, or right-click a toggle).
   from 0 to 721 money a second without losing an egg).
 - **Snipe For Animals**: an auto farm in tabs of its own. Every shot taken the moment the lock is ready,
   range training with every x2 taken, pets, the shop, bounties and rewards; the game's pop-ups shut.
-- **Build an AI**: an auto farm that plays the whole game: it builds machines from the best parts it can
-  afford (the old ones swapped out and sold), wires them, trains the model and fixes every glitch, resets
-  breakers, moves up from the garage to the warehouse, and there builds racks of server nodes, with the
-  drop splitters, power strips, network switch and AC the room needs. Machines stand in neat rows; nothing
-  is left in the way. One account went from 4 to 15,430 TF hands off. Robux is never asked for.
+- **Build an AI**: an auto farm that plays the whole game: it builds machines from the best parts only (every
+  card, stick, supply and fan the strongest the shop sells, never a weaker one), wires them, trains the model
+  and fixes every glitch, resets breakers, moves up from the garage to the warehouse, and there builds racks of
+  server nodes, with the drop splitters, power strips, network switch and AC the room needs. From the Loft on
+  it builds six-card open frames (on the dryer outlet through a splitter) and takes the old towers apart for
+  them; machines go on the rig shelves by the router; anything swapped out or useless is sold within seconds.
+  Help a mate: stand on a friend's lot and it works theirs, with their cash and what they allow. One Loft went
+  from 132 to 1,650 TF in about 45 minutes, then moved to the warehouse by itself. Robux is never asked for.
 - **Blade Ball**: an auto parry and more, in tabs of their own. It parries by pressing your own Block key, so
   the game's own parry runs as if you pressed it, timed on the ball's real path: the hub reads how the server
   steers the ball, so a curved shot, and a fast straight one that swerves late, are timed where they will
