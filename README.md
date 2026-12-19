@@ -146,12 +146,14 @@ can be changed in the hub (Keys tab, or right-click a toggle).
   range training with every x2 taken, pets, the shop, bounties and rewards; the game's pop-ups shut.
 - **Build an AI**: an auto farm that plays the whole game: it builds machines from the best parts only (every
   card, stick, supply and fan the strongest the shop sells, never a weaker one), wires them, trains the model
-  and fixes every glitch, resets breakers, moves up from the garage to the warehouse, and there builds racks of
-  server nodes, with the drop splitters, power strips, network switch and AC the room needs. From the Loft on
-  it builds six-card open frames (on the dryer outlet through a splitter) and takes the old towers apart for
-  them; machines go on the rig shelves by the router; anything swapped out or useless is sold within seconds.
-  Help a mate: stand on a friend's lot and it works theirs, with their cash and what they allow. One Loft went
-  from 132 to 1,650 TF in about 45 minutes, then moved to the warehouse by itself. Robux is never asked for.
+  and fixes every glitch, resets breakers, and moves up from the garage to the big warehouse. From the Loft on it
+  builds six-card open frames and takes the old towers apart for them; in the warehouses, racks of server nodes
+  with the splitters, strips, switches and AC the room needs. In the big warehouse it has the liquid loop fitted,
+  bolts liquid racks, plugs their power, network and coolant hoses, fills them with Corbel L8 nodes, and sells
+  the old air-cooled racks as the new ones take over. A Connections card checks every rack, node and rig all the
+  time, says what is missing where, and puts it right. Leads are taken out of their boxes and spare ones sold; a
+  bay with something in it is cleared or skipped; nothing is bought or tried for ever. Help a mate: stand on a
+  friend's lot and it works theirs, with their cash and what they allow. Robux is never asked for.
 - **Blade Ball**: an auto parry and more, in tabs of their own. It parries by pressing your own Block key, so
   the game's own parry runs as if you pressed it, timed on the ball's real path: the hub reads how the server
   steers the ball, so a curved shot, and a fast straight one that swerves late, are timed where they will
