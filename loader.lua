@@ -17,7 +17,7 @@
 -- comes as packs of frames (packs/*.pack) that are taken apart here, in the picture sizes that
 -- suit the screen; the hub runs without its films, so one that does not arrive never stops a
 -- start.
-local RAW = "https://raw.githubusercontent.com/Mrzaytoon/based-hub/"
+local RAW = "https://raw.githubusercontent.com/Karolos1702/BasedHub/"
 local ROOT, SCRIPT, LIST = "BasedHub", "BasedHub.lua", "install.json"
 local RECORD = ROOT .. "/cache/installed.json"
 local FORMAT = 1          -- the newest install.json this file understands
