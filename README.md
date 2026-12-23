@@ -5,9 +5,7 @@ per-game modules.
 
 ## Run it
 
-```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/Mrzaytoon/based-hub/main/loader.lua"))()
-```
+~```
 
 The first run downloads the hub, the fonts, icons and sounds it uses, and its films (the intros,
 and the one on the Home tab) into your executor's workspace, and shows how far along it is: about
