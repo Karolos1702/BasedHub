@@ -18,8 +18,10 @@ the build you already have.
 
 The intro is the BASED lotion ad (11 seconds). **Space** skips it, and Settings › Intro picks
 another (the BASED brand film, Neverlose vs BASED, Cinematic, Shuffle), a quick one, or none.
-The interface is **BASED**: glass and a sidebar. A second one, **Unnamed** (the dark two-column
-menu), has the same tabs and settings: Settings › Menu style, or the menu at the window's top.
+The interface is **BASED**: glass and a sidebar, with 35 colour themes to pick from by their pictures,
+28 accents, and a theme of your own (Settings › On screen).
+On a phone or a tablet it lays itself out for touch by itself: bigger rows, a menu you can hold and
+drag, buttons on screen for the keys. (New: tell us how it does on yours.)
 
 | Key | Does |
 | --- | --- |
@@ -144,6 +146,10 @@ can be changed in the hub (Keys tab, or right-click a toggle).
   from 0 to 721 money a second without losing an egg).
 - **Snipe For Animals**: an auto farm in tabs of its own. Every shot taken the moment the lock is ready,
   range training with every x2 taken, pets, the shop, bounties and rewards; the game's pop-ups shut.
+- **Build an Internet Cafe**: an autopilot. It orders, places and upgrades computers, desks, chairs
+  and consoles within what the room, the power and the money allow, seats and serves customers, helps
+  with tech trouble, cleans, takes payments, runs snacks and staff, buys rooms and takes a loan when it
+  pays for itself. Every part of it can be switched off. It never spends Robux.
 - **Build an AI**: an auto farm that plays the whole game: it builds machines from the best parts only (every
   card, stick, supply and fan the strongest the shop sells, never a weaker one), wires them, trains the model
   and fixes every glitch, resets breakers, and moves up from the garage to the big warehouse. From the Loft on it
